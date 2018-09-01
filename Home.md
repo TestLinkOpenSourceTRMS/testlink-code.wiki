@@ -1,1 +1,44 @@
-Welcome to the Test Link - Open source Test and Requirements Management System
+# Welcome to the Test Link - Open source Test and Requirements Management System
+
+# 20180901 - Important Changes on next release (1.9.18)
+
+TestLink 1.9.18 will be released with important changes regarding how different Test Specification and Requirement Specification will related among then, and with following artifacts: 
+
+* test case attachments
+* test case relations
+* test case keywords
+* requirement attachments
+* requirement coverage.
+
+When the test case version and requirement version concept were introduced, the simple past was to maintain the same old behavior were the main artifacts were the test case and the requirements.
+
+This kind of behavior imposed some limits that were detailed by different users.
+One company decided to be the sponsor of a new development, that will be the new behavior since TestLink 1.9.18
+
+
+## Test Case Attachments
+This concept will be transformed in Test Case Version Attachments
+Each Test Case Version will have its own attachments.
+
+## Requirements Attachments
+This concept will be transformed in Requirement Version Attachments
+Each Requirement Version will have its own attachments.
+
+## Test Case Keywords 
+This concept will be transformed in Test Case Version Keywords
+Each Test Case Version will have its own keywords.
+
+## Test Case Relations 
+This concept will be transformed in Test Case Version Relations
+Each Test Case Version will have its own relations.
+
+
+## Requirement coverage.
+Req - Test Case links, will become Req Version - Test Case Versions Links.
+
+This is a raw presentation of future changes, just to allow TestLink users to be alert regarding changes that will get, when upgrading to 1.9.18.
+
+More detailed information is going to be available during the next weeks.
+
+_**This new behavior will the only available, no options to continue with old behavior will be available.**_
+_**We think this will be a good improvement for TestLink, providing users fine grain control of entities and its relationships.**_
