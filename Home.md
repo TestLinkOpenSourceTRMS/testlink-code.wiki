@@ -16,18 +16,21 @@ This kind of behavior imposed some limits that were detailed by different users.
 One company decided to be the sponsor of a new development, that will be the new behavior since TestLink 1.9.18
 
 
-## Test Case Attachments
+## TCA - Test Case Attachments
 This concept will be transformed in Test Case Version Attachments
 Each Test Case Version will have its own attachments.
 
-### Attachment Management when a new Test Case Version is created
+### TCA.AM - Attachment Management when a new Test Case Version is created
 When creating a new version of a test case, the attachments from the previous version should be copied.  
 This means that several instance/copies of the same files will exist on the file repository.
 
-### Attachment Upgrade
+### TCA.AU - Attachment Upgrade
 If an upgrade to the attachments is needed in a version **that can be edited**, the outdated attachments will be removed manually and replaced by the updated attachments.
 
-
+### TCA.AMAE - Attachment Management After Test Case Version execution 
+it must not be possible:  
+a) to delete an attachment from that version of the test case.   
+b) to add an attachment from that version of the test case.  
 
 ## Requirements Attachments
 This concept will be transformed in Requirement Version Attachments
