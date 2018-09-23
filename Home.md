@@ -75,6 +75,11 @@ b). at the execution of any test case version part of the relation.
 ## RQCOV - Requirement coverage =>  Req Version <-> Test Case Version link
 Req - Test Case links, will become Req Version - Test Case Versions Links.
 
+### RQCOV.TCVEXEC - The link must be frozen at the execution of the test case
+1. Link cannot be deleted    
+2. TC Version FROZEN  
+3. REQ Version FROZEN      
+
 ### RQCOV - Use Case 01 - Create Req, Create Test Case, Create coverage link
  
 1. Create a requirement version 1  
@@ -121,7 +126,21 @@ b. Link 01 - TC Version 1 - REQ Version 1 will be FROZEN
 
 c. Link 02 - TC Version 2 - REQ Version 1 -> **is the ACTIVE Link**
 
+### RQCOV - Use Case 05 - Create Req, Create Test Case, Create coverage link,Create REQ Version = Coverage Link Frozen
+ 
+1. Create a requirement version 1
+2. Create a test case version 1
+3. Link the requirement (version 1) to the test case (version 1)
 
+*The User cannot choose what TC Version or REQ Version to link, TestLink will use for both entities latest available versions. Then the link will be TC Version 1-REQ Version 1*
+
+4. Create a version 2 for the requirement
+5. Link TC Version 1 - REQ Version 1 will be FROZEN. 
+*b.1 Link cannot be deleted*  
+*b.2 TC Version 1 FROZEN*    
+*b.3 REQ Version 1 FROZEN*    
+
+c. Link 02 - TC Version 1 - REQ Version 2 -> **is the ACTIVE Link**
 
 
 ## Very Important Notice 
