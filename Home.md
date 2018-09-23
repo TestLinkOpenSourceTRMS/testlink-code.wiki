@@ -20,16 +20,19 @@ One company decided to be the sponsor of a new development, that will be the new
 This concept will be transformed in Test Case Version Attachments
 Each Test Case Version will have its own attachments.
 
-### Attachment Management when new Test Case Version is created
+### Attachment Management when a new Test Case Version is created
 When creating a new version of a test case, the attachments from the previous version should be copied.  
-This means that several instance/copies of the same files will exists on the file repository.
-
-
+This means that several instance/copies of the same files will exist on the file repository.
 
 
 ## Requirements Attachments
 This concept will be transformed in Requirement Version Attachments
 Each Requirement Version will have its own attachments.
+
+### Attachment Management when a new Requirement Version is created
+When creating a new version of a requirement, the attachments from the previous version should be copied.  
+This means that several instance/copies of the same files will exist on the file repository.
+
 
 ## Test Case Keywords 
 This concept will be transformed in Test Case Version Keywords
