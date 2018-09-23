@@ -83,6 +83,14 @@ Req - Test Case links, will become Req Version - Test Case Versions Links.
 
 *The user can not choose what TC Version or REQ Version to link, TestLink will use for both entities latest available versions. Then the link will be TC Version 1-REQ Version 1*
 
+### RQCOV - Use Case 02 - Create Req, Create Several TC Versions, then Create coverage link
+1. Create a requirement version 1
+2. Create a test case version 1, then version 2, then version 3
+3. Link the requirement (version 1) to the test case (version 3)
+
+*The User can not choose what TC Version or REQ Version to link, TestLink will use for both entities latest available versions. Then the link will be TC Version 3-REQ Version 1
+It will be impossible to create a coverage link from any REQ to TC Version 1 or TC Version 2*
+
 
 
 ## Very Important Notice 
