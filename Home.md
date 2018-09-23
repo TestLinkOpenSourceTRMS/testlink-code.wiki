@@ -72,6 +72,7 @@ Each Test Case Version will have its own relations.
 ## Requirement coverage.
 Req - Test Case links, will become Req Version - Test Case Versions Links.
 
+## Very Important Notice 
 This is a raw presentation of future changes, just to allow TestLink users to be alert regarding changes that will get, when upgrading to 1.9.18.
 
 More detailed information is going to be available during the next weeks.
