@@ -44,13 +44,29 @@ This means that several instance/copies of the same files will exist on the file
 If an upgrade to the attachments is needed in a version **that can be edited**, the outdated attachments will be removed manually and replaced by the updated attachments.
 
 
-## Test Case Keywords 
+## TCK - Test Case Keywords 
 This concept will be transformed in Test Case Version Keywords
 Each Test Case Version will have its own keywords.
+
+### TCK.LTCV Link to Test Case Version
+Keywords will be related to the version of a Test Case, and not to the whole Test Case
+
+### TCK.NTCV - Keyword Management when a new Test Case Version is created
+When creating a new version of a Test Case, the Keywords from the previous version should be copied.
+Because older versions will be setted frozen, no action on keywords will be possible.  
+
+### TCK.BLK Block Keyword Management After Test Case Execution
+After a test case version is executed, it must not be possible:  
+a) to delete a keyword from that version of the test case.  
+b) to add a keyword from that version of the test case.  
+
+
+
 
 ## Test Case Relations 
 This concept will be transformed in Test Case Version Relations
 Each Test Case Version will have its own relations.
+
 
 
 ## Requirement coverage.
