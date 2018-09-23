@@ -103,6 +103,25 @@ It will be impossible to create a coverage link from any REQ to TC Version 1 or 
 Then the link will be TC Version 1-REQ Version 3
 It will be impossible to create a coverage link from any TC to REQ Version 1 or REQ Version 2*
 
+### RQCOV - Use Case 04 - Create Req, Create Test Case, Create coverage link, Create TC Version = Automatic Coverage Link + Coverage Link and entities Frozen
+
+1. Create a requirement version 1
+2. Create a test case version 1
+3. Link the requirement (version 1) to the test case (version 1)
+
+*User can not choose what TC Version or REQ Version to link, TestLink will use for both entities latest available versions.
+Then the link will be TC Version1 - REQ Version 1*
+
+4. Create a version 2 of the test case
+a. TestLink will automatically create a new link between REQ Version 1 and TC Version 2.
+b. Link 01 - TC Version 1 - REQ Version 1 will be FROZEN 
+b.1 Link cannot be deleted
+b.2 TC Version 1 FROZEN
+b.3 REQ Version 1 FROZEN
+
+c. Link 02 - TC Version 2 - REQ Version 1 -> is the ACTIVE Link
+
+
 
 
 ## Very Important Notice 
