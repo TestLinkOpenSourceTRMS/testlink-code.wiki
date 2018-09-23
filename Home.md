@@ -24,6 +24,10 @@ Each Test Case Version will have its own attachments.
 When creating a new version of a test case, the attachments from the previous version should be copied.  
 This means that several instance/copies of the same files will exist on the file repository.
 
+### Attachment Upgrade
+If an upgrade to the attachments is needed in a version **that can be edited**, the outdated attachments will be removed manually and replaced by the updated attachments.
+
+
 
 ## Requirements Attachments
 This concept will be transformed in Requirement Version Attachments
