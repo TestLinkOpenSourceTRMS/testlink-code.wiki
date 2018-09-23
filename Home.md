@@ -32,13 +32,16 @@ it must not be possible:
 a) to delete an attachment from that version of the test case.   
 b) to add an attachment from that version of the test case.  
 
-## Requirements Attachments
+## RQA - Requirements Attachments
 This concept will be transformed in Requirement Version Attachments
 Each Requirement Version will have its own attachments.
 
-### Attachment Management when a new Requirement Version is created
+### RQA.AM - Attachment Management when a new Requirement Version is created
 When creating a new version of a requirement, the attachments from the previous version should be copied.  
 This means that several instance/copies of the same files will exist on the file repository.
+
+### RQA.AU - Attachment Upgrade
+If an upgrade to the attachments is needed in a version **that can be edited**, the outdated attachments will be removed manually and replaced by the updated attachments.
 
 
 ## Test Case Keywords 
