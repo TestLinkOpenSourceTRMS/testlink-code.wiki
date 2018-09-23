@@ -59,13 +59,17 @@ After a test case version is executed, it must not be possible:
 a) to delete a keyword from that version of the test case.  
 b) to add a keyword from that version of the test case.  
 
-## Test Case Versions Relations 
+## TCR - Test Case Versions Relations 
 This concept will be transformed in Test Case Version Relations
 Each Test Case Version will have its own relations.
 
 
+### TCR.NTCV - Relation Management when a new Test Case Version is created.
+When creating a new version of a Test Case, the Relations from the previous version should be copied.
 
-
+### TCR.NFRZ - The Relation must be frozen, **this means that cannot be deleted**, when one of the following events will happen:  
+a). a new version of any of the test case version part of the relation.  
+b). at the execution of any test case version part of the relation.
 
 
 ## RQV - Requirement coverage =>  Req Version <-> Test Case Version link
