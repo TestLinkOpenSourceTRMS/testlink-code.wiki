@@ -113,13 +113,13 @@ It will be impossible to create a coverage link from any TC to REQ Version 1 or 
 Then the link will be TC Version1 - REQ Version 1*
 
 4. Create a version 2 of the test case
-a. TestLink will automatically create a new link between REQ Version 1 and TC Version 2.
-b. Link 01 - TC Version 1 - REQ Version 1 will be FROZEN 
-b.1 Link cannot be deleted
-b.2 TC Version 1 FROZEN
-b.3 REQ Version 1 FROZEN
+a. TestLink will automatically create a new link between REQ Version 1 and TC Version 2.  
+b. Link 01 - TC Version 1 - REQ Version 1 will be FROZEN   
+*b.1 Link cannot be deleted*  
+*b.2 TC Version 1 FROZEN*    
+*b.3 REQ Version 1 FROZEN*    
 
-c. Link 02 - TC Version 2 - REQ Version 1 -> is the ACTIVE Link
+c. Link 02 - TC Version 2 - REQ Version 1 -> **is the ACTIVE Link**
 
 
 
