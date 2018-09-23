@@ -142,8 +142,20 @@ c. Link 02 - TC Version 2 - REQ Version 1 -> **is the ACTIVE Link**
 
 c. Link 02 - TC Version 1 - REQ Version 2 -> **is the ACTIVE Link**
 
+## NCO - New Configuration Options related to Test Case Version Execution Effects
 
-## Very Important Notice 
+### What can be done on attachments related to Test Case Version Specification
+*$tlCfg->testcase_cfg->downloadOnlyAfterExec = TRUE;*
+
+### What will happen with related/linked Requirements Versions
+*$tlCfg->testcase_cfg->reqLinkingDisabledAfterExec = TRUE;*
+
+#### Effects on related Requirement Version (Freeze)
+*$tlCfg->testcase_cfg->freezeReqVersionAfterExec = TRUE;*
+
+ 
+
+# Very Important Notice 
 This is a raw presentation of future changes, just to allow TestLink users to be alert regarding changes that will get, when upgrading to 1.9.18.
 
 More detailed information is going to be available during the next weeks.
