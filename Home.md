@@ -4,11 +4,11 @@
 
 TestLink 1.9.18 will be released with important changes regarding how different Test Specification and Requirement Specification will related among then, and with following artifacts: 
 
-* test case attachments
-* test case relations
-* test case keywords
-* requirement attachments
-* requirement coverage.
+* test case attachments => test case **version** attachments
+* test case relations => test case **versions** relations
+* test case keywords => test case **versions** keywords
+* requirement attachments => requimente **versions** attachments
+* requirement coverage => requirement **versions** <-> test case **versions** links
 
 When the test case version and requirement version concept were introduced, the simple past was to maintain the same old behavior were the main artifacts were the test case and the requirements.
 
@@ -16,7 +16,7 @@ This kind of behavior imposed some limits that were detailed by different users.
 One company decided to be the sponsor of a new development, that will be the new behavior since TestLink 1.9.18
 
 
-## TCA - Test Case Attachments
+## TCA - Test Case Version Attachments
 This concept will be transformed in Test Case Version Attachments
 Each Test Case Version will have its own attachments.
 
@@ -32,7 +32,7 @@ it must not be possible:
 a) to delete an attachment from that version of the test case.   
 b) to add an attachment from that version of the test case.  
 
-## RQA - Requirements Attachments
+## RQA - Requirements Version Attachments
 This concept will be transformed in Requirement Version Attachments
 Each Requirement Version will have its own attachments.
 
@@ -43,8 +43,7 @@ This means that several instance/copies of the same files will exist on the file
 ### RQA.AU - Attachment Upgrade
 If an upgrade to the attachments is needed in a version **that can be edited**, the outdated attachments will be removed manually and replaced by the updated attachments.
 
-
-## TCK - Test Case Keywords 
+## TCK - Test Case Version Keywords 
 This concept will be transformed in Test Case Version Keywords
 Each Test Case Version will have its own keywords.
 
@@ -60,17 +59,18 @@ After a test case version is executed, it must not be possible:
 a) to delete a keyword from that version of the test case.  
 b) to add a keyword from that version of the test case.  
 
-
-
-
-## Test Case Relations 
+## Test Case Versions Relations 
 This concept will be transformed in Test Case Version Relations
 Each Test Case Version will have its own relations.
 
 
 
-## Requirement coverage.
+
+
+
+## RQV - Requirement coverage =>  Req Version <-> Test Case Version link
 Req - Test Case links, will become Req Version - Test Case Versions Links.
+
 
 ## Very Important Notice 
 This is a raw presentation of future changes, just to allow TestLink users to be alert regarding changes that will get, when upgrading to 1.9.18.
