@@ -72,8 +72,17 @@ a). a new version of any of the test case version part of the relation.
 b). at the execution of any test case version part of the relation.
 
 
-## RQV - Requirement coverage =>  Req Version <-> Test Case Version link
+## RQCOV - Requirement coverage =>  Req Version <-> Test Case Version link
 Req - Test Case links, will become Req Version - Test Case Versions Links.
+
+### RQCOV - Use Case 01 - Create Req, Create Test Case, Create coverage link
+ 
+1. Create a requirement version 1  
+2. Create a test case version 1  
+3. Link the requirement (version 1) to the test case (version 1)  
+
+*The user can not choose what TC Version or REQ Version to link, TestLink will use for both entities latest available versions. Then the link will be TC Version 1-REQ Version 1*
+
 
 
 ## Very Important Notice 
