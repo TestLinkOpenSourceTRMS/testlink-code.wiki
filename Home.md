@@ -1,6 +1,7 @@
 # Welcome to the Test Link - Open source Test and Requirements Management System
 
 # 20180901 - Important Changes on next release (1.9.18)
+*updated on 20180924*
 
 TestLink 1.9.18 will be released with important changes regarding how different Test Specification and Requirement Specification will related among then, and with following artifacts: 
 
@@ -15,8 +16,19 @@ When the test case version and requirement version concept were introduced, the 
 This kind of behavior imposed some limits that were detailed by different users.
 One company decided to be the sponsor of a new development, that will be the new behavior since TestLink 1.9.18
 
+# Very Important Notice 
+This is a raw presentation of future changes, just to allow TestLink users to be alert regarding changes that will get, when upgrading to 1.9.18.
 
-## TCA - Test Case Version Attachments
+More detailed information is going to be available during the next weeks.
+
+_**This new behavior will the only available, no options to continue with old behavior will be available.**_
+_**We think this will be a good improvement for TestLink, providing users fine grain control of entities and its relationships.**_
+
+
+# Disclaimer
+**The information provided on this document is intended for informational purposes only. Information may be changed or updated without notic**
+
+# TCA - Test Case Version Attachments
 This concept will be transformed in Test Case Version Attachments
 Each Test Case Version will have its own attachments.
 
@@ -32,7 +44,7 @@ it must not be possible:
 a) to delete an attachment from that version of the test case.   
 b) to add an attachment from that version of the test case.  
 
-## RQA - Requirements Version Attachments
+# RQA - Requirements Version Attachments
 This concept will be transformed in Requirement Version Attachments
 Each Requirement Version will have its own attachments.
 
@@ -43,7 +55,7 @@ This means that several instance/copies of the same files will exist on the file
 ### RQA.AU - Attachment Upgrade
 If an upgrade to the attachments is needed in a version **that can be edited**, the outdated attachments will be removed manually and replaced by the updated attachments.
 
-## TCK - Test Case Version Keywords 
+# TCK - Test Case Version Keywords 
 This concept will be transformed in Test Case Version Keywords
 Each Test Case Version will have its own keywords.
 
@@ -59,7 +71,7 @@ After a test case version is executed, it must not be possible:
 a) to delete a keyword from that version of the test case.  
 b) to add a keyword from that version of the test case.  
 
-## TCR - Test Case Versions Relations 
+# TCR - Test Case Versions Relations 
 This concept will be transformed in Test Case Version Relations
 Each Test Case Version will have its own relations.
 
@@ -72,7 +84,7 @@ a). a new version of any of the test case version part of the relation.
 b). at the execution of any test case version part of the relation.
 
 
-## RQCOV - Requirement coverage =>  Req Version <-> Test Case Version link
+# RQCOV - Requirement coverage =>  Req Version <-> Test Case Version link
 Req - Test Case links, will become Req Version - Test Case Versions Links.
 
 ### RQCOV.TCVEXEC - The link must be frozen at the execution of the test case
@@ -87,7 +99,7 @@ Req - Test Case links, will become Req Version - Test Case Versions Links.
 * Keywords cannot be removed/added.  
  
 ### RQCOV.TCVELBL - Add/Remove links to Requirement Versions will be BLOCKED at the execution of the test case
-After a Test Case Version has been executed, **neither remove existent links nor add links requirements versions will be possible.**.
+After a Test Case Version has been executed, **neither remove existent links nor add links requirements versions will be possible.**    
 Remove is not possible because links are **FROZEN.**
 
 
@@ -154,7 +166,7 @@ c. Link 02 - TC Version 2 - REQ Version 1 -> **is the ACTIVE Link**
 
 c. Link 02 - TC Version 1 - REQ Version 2 -> **is the ACTIVE Link**
 
-## NCO - New Configuration Options related to Test Case Version Execution Effects
+# NCO - New Configuration Options related to Test Case Version Execution Effects
 
 ### What can be done on attachments related to Test Case Version Specification
 *$tlCfg->testcase_cfg->downloadOnlyAfterExec = TRUE;*
@@ -164,13 +176,3 @@ c. Link 02 - TC Version 1 - REQ Version 2 -> **is the ACTIVE Link**
 
 #### Effects on related Requirement Version (Freeze)
 *$tlCfg->testcase_cfg->freezeReqVersionAfterExec = TRUE;*
-
- 
-
-# Very Important Notice 
-This is a raw presentation of future changes, just to allow TestLink users to be alert regarding changes that will get, when upgrading to 1.9.18.
-
-More detailed information is going to be available during the next weeks.
-
-_**This new behavior will the only available, no options to continue with old behavior will be available.**_
-_**We think this will be a good improvement for TestLink, providing users fine grain control of entities and its relationships.**_
