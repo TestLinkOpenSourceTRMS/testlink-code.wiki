@@ -86,6 +86,10 @@ Req - Test Case links, will become Req Version - Test Case Versions Links.
 * Attachments can be only downloaded.  
 * Keywords cannot be removed/added.  
  
+### RQCOV.TCVELBL - Add/Remove links to Requirement Versions will be BLOCKED at the execution of the test case
+After a Test Case Version has been executed, **neither remove existent links nor add links requirements versions will be possible.**.
+Remove is not possible because links are **FROZEN.**
+
 
 
 ### RQCOV - Use Case 01 - Create Req, Create Test Case, Create coverage link
