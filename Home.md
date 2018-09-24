@@ -81,6 +81,12 @@ Req - Test Case links, will become Req Version - Test Case Versions Links.
 3. REQ Version FROZEN      
    (see https://github.com/TestLinkOpenSourceTRMS/testlink-code/wiki/Home/_edit#nco---new-configuration-options-related-to-test-case-version-execution-effects)
 
+**Test Case Version FROZEN Meaning**
+* The attributes of the Test Case Version cannot be modified.  
+* Attachments can be only downloaded.  
+* Keywords cannot be removed/added.  
+ 
+
 
 ### RQCOV - Use Case 01 - Create Req, Create Test Case, Create coverage link
  
