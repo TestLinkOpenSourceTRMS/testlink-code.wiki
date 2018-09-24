@@ -79,6 +79,8 @@ Req - Test Case links, will become Req Version - Test Case Versions Links.
 1. Link cannot be deleted    
 2. TC Version FROZEN  
 3. REQ Version FROZEN      
+   (see https://github.com/TestLinkOpenSourceTRMS/testlink-code/wiki/Home/_edit#nco---new-configuration-options-related-to-test-case-version-execution-effects)
+
 
 ### RQCOV - Use Case 01 - Create Req, Create Test Case, Create coverage link
  
