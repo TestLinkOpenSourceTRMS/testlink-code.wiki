@@ -53,3 +53,7 @@ https://stackoverflow.com/questions/45311124/directory-is-not-writable-centos7-a
 this issue is present (@20200430) and I'm going to work to solve it.
 **Workaround**
 create the DB user BEFORE start installation.
+
+**TestLink**  
+**SELINUX**
+**Selinux**
